@@ -1,0 +1,18 @@
+[project]
+name = "17-the-top-llm-pick"
+version = "0.1.0"
+description = "why do LLMs answer 17 when asked for a random number from 1 to 30?"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
