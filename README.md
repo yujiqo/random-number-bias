@@ -1,6 +1,6 @@
 # 17 the top llm pick
 
-a small educational project. ask a chat model "pick a random number from 1 to 30" and it often says 17. why? this repo tries to answer that with a small experiment you can run on a laptop CPU.
+ask a chat model "pick a random number from 1 to 30" and it often says 17. why? this repo tries to answer that with a small experiment you can run on a laptop CPU.
 
 the claim that big chat models prefer 17 is the starting question here, not something this repo measures. see [sources](#sources) for what others found.
 
